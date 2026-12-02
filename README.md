@@ -1,1 +1,1 @@
-kick_all
+kick all
